@@ -3,6 +3,6 @@ Cara menggunakan Kalkulator:
 2. Buat directory
 3. Clone repository ini dengn menggunakan perintah "git clone https://github.com/balaantara/WebDevCollaborationProject.git"
 4. Buka repository yang sudah di-clone
-5. Pilih file calcultaor.py
-6. Jalankan menggunakan cmd/terminal dengan perintah "python3 calculator.py"
+5. Pilih file metrick.py
+6. Jalankan menggunakan cmd/terminal dengan perintah "python3 metrick.py"
 6. Selesai
